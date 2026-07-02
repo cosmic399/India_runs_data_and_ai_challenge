@@ -1,0 +1,10 @@
+# Ignore large datasets and system files
+candidates.jsonl
+candidates.jsonl.gz
+__MACOSX/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd

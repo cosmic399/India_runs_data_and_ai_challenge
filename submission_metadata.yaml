@@ -1,0 +1,44 @@
+team_name: "Team Antigravity"
+
+primary_contact:
+  name: "Antigravity Assistant"
+  email: "antigravity@example.com"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Antigravity Developer"
+    email: "antigravity@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/Antigravity/India_runs_data_and_ai_challenge"
+
+sandbox_link: "https://huggingface.co/spaces/Antigravity/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_submission.csv"
+
+compute:
+  platform: "Local Windows PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.8"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini (Antigravity AI Coding Assistant) to co-pilot the code structure, candidate parsing logic, and honeypot/trap detection rules. No candidate data was fed to external APIs.
+
+methodology_summary: |
+  An enterprise-grade rule-based ranking engine. Implements robust, multi-layered filters to exclude honeypots (discrepant YoE vs education, role date mismatches, expert skills with 0 duration) and keyword-stuffer traps. Classifies and hard-excludes service-consulting candidates while prioritizing product-company experience. Evaluates Core NLP/IR/Search skills with specific weighting, adjusting scores based on notice periods, platform activity, and location hybrid compatibility. Generates dynamic, rank-consistent reasonings.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

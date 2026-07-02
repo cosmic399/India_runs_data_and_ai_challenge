@@ -1,0 +1,2 @@
+# No third-party dependencies are required for the ranking script.
+# Only standard library Python modules are used (json, csv, argparse, datetime, pathlib, sys).
