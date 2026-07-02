@@ -10,9 +10,9 @@ team_members:
     email: "antigravity@example.com"
     role: "ML Engineer"
 
-github_repo: "https://github.com/Antigravity/India_runs_data_and_ai_challenge"
+github_repo: "https://github.com/cosmic399/India_runs_data_and_ai_challenge"
 
-sandbox_link: "https://huggingface.co/spaces/Antigravity/redrob-ranker"
+sandbox_link: "https://huggingface.co/spaces/cosmos3/redrob-ranker"
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_submission.csv"
 
