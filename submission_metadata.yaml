@@ -1,14 +1,19 @@
-team_name: "Team Antigravity"
+team_name: "cosmos3"
 
 primary_contact:
-  name: "Antigravity Assistant"
-  email: "antigravity@example.com"
-  phone: "+91-9999999999"
+  name: "Chandra sekhar reddy Gurrala"
+  email: "gcsr2006@Gmail.com"
+  phone: "+91-8328291204"
 
 team_members:
-  - name: "Antigravity Developer"
-    email: "antigravity@example.com"
+  - name: "chandra sekhar reddy Gurrala"
+    email: "gcsr2006@Gmail.com"
     role: "ML Engineer"
+  - name: "Teja Battula"
+    email: "gcsr2829@gmail.com"
+    role: "ml Engineer and framework manager"
+
+  
 
 github_repo: "https://github.com/cosmic399/India_runs_data_and_ai_challenge"
 
@@ -17,9 +22,9 @@ sandbox_link: "https://huggingface.co/spaces/cosmos3/redrob-ranker"
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_submission.csv"
 
 compute:
-  platform: "Local Windows PC"
+  platform: "lenovo ideapad 3"
   cpu_cores: 8
-  ram_gb: 16
+  ram_gb: 8gb
   python_version: "3.8"
   os: "Windows 11"
   uses_gpu_for_inference: false
@@ -28,10 +33,12 @@ compute:
   pre_computation_time_minutes: 0
 
 ai_tools_used:
-  - "Gemini"
+  - "Gemini" 
+  - "Antigravity"
 
 ai_usage_summary: |
   Used Gemini (Antigravity AI Coding Assistant) to co-pilot the code structure, candidate parsing logic, and honeypot/trap detection rules. No candidate data was fed to external APIs.
+  used anitigravity to write the code and to test .
 
 methodology_summary: |
   An enterprise-grade rule-based ranking engine. Implements robust, multi-layered filters to exclude honeypots (discrepant YoE vs education, role date mismatches, expert skills with 0 duration) and keyword-stuffer traps. Classifies and hard-excludes service-consulting candidates while prioritizing product-company experience. Evaluates Core NLP/IR/Search skills with specific weighting, adjusting scores based on notice periods, platform activity, and location hybrid compatibility. Generates dynamic, rank-consistent reasonings.
